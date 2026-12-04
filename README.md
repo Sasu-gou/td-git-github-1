@@ -1,5 +1,6 @@
 # Club cybersécurité
-Bienvenue au club cybersecurite de notre établissement.
+Bienvenue au club cybersecurite de notre établissement, ouvert aux passionnés du numérique.
+
 
 ## Objectif
 Apprendre à collaborer avec Git et GitHub.
